@@ -1,0 +1,72 @@
+/* index.css - Global Styles and Design System for İmren Kebap */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+:root {
+  --bg-warm: #FCF9F4;
+  --card-bg: #FFFFFF;
+  --primary: #C92C2C; /* Warm Turkish Kebab Red */
+  --primary-hover: #A51D1D;
+  --secondary: #E06A3B; /* Clay Oven Orange */
+  --accent: #E0A93B; /* Butter Gold */
+  --text-dark: #3D2B22; /* Cozy Roasted Coffee Brown (Warmer than charcoal) */
+  --text-muted: #7A665A; /* Soft Clay Gray */
+  --border-color: #ECE0D1;
+  --shadow-sm: 0 2px 8px rgba(61, 43, 34, 0.04);
+  --shadow-md: 0 8px 24px rgba(61, 43, 34, 0.08);
+  --shadow-lg: 0 16px 40px rgba(61, 43, 34, 0.12);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--bg-warm);
+  color: var(--text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+button {
+  font-family: 'Outfit', sans-serif;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-warm);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
